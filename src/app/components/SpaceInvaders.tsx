@@ -46,13 +46,13 @@ const PLAYER_WIDTH = 50;
 const PLAYER_HEIGHT = 30;
 const PLAYER_SPEED = 5;
 const BULLET_SPEED = 7;
-const ENEMY_ROWS = 5;
-const ENEMY_COLS = 10;
+const ENEMY_ROWS = 6;
+const ENEMY_COLS = 12;
 const ENEMY_WIDTH = 40;
 const ENEMY_HEIGHT = 30;
 const ENEMY_SPACING = 10;
-const ENEMY_SPEED = 1;
-const ENEMY_DROP = 30;
+const ENEMY_SPEED = 0.5;
+const ENEMY_DROP = 20;
 
 export default function SpaceInvaders() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
